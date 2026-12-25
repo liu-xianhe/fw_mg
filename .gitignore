@@ -1,0 +1,37 @@
+# Rust 构建产物
+/target/
+/keygen/target/
+**/*.rmeta
+**/*.rlib
+**/*.d
+
+# 授权与模式标记（机器绑定 / 环境相关）
+/license.key
+*.key
+/admin
+
+# 运行时数据：固件包、日志（含保密内容）
+/fw/
+/log/
+*.fwpkg
+*.fwparams.json
+
+# 备份与临时文件
+*.bak
+*.tmp
+*.old
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# 操作系统生成文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 工作区辅助数据
+.workbuddy/

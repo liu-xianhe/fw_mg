@@ -1,0 +1,26 @@
+[package]
+name = "fw_mg"
+version = "0.1.0"
+edition = "2024"
+description = "Firmware package & flash tool built with probe-rs and egui"
+
+[dependencies]
+eframe = "0.32.3"
+egui = "0.32.3"
+probe-rs = "0.32.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+aes-gcm = "0.10"
+hkdf = "0.13"
+sha2 = "0.11"
+rand = "0.8"
+zstd = "0.13"
+rfd = "0.15"
+hex = "0.4"
+ihex = "3"
+object = "0.39"
+zeroize = "1"
+chrono = "0.4"
+rmcp = { version = "3.17", features = ["schemars", "transport-io"] }
+schemars = "1"
+tokio = { version = "=1.54.2", features = ["rt-multi-thread"] }

@@ -1,0 +1,12 @@
+[package]
+name = "fw_mg_keygen"
+version = "0.1.0"
+edition = "2024"
+description = "FW-MG machine-bound license key generator"
+
+[dependencies]
+eframe = "0.32.3"
+egui = "0.32.3"
+sha2 = "0.11"
+hex = "0.4"
+zeroize = "1"
